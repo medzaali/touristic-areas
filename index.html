@@ -13,7 +13,7 @@
       <link rel ="stylesheet"href="style.css">
 
       <!--Our javascript file ("defer"waits for the page to load first)-->
-      <script src="ssript js"defer></script>
+      <script src="script.js" defer></script>
     </head>
     <body>
 
@@ -27,7 +27,7 @@
         <a href="#gederuins">Gederuins</a>
         <a href="#fortjesus">FortJesus</a>
         <a href="#mamangina">MamaNgina</a>
-        <a href="likoniferry">LikoniFerry</a>
+        <a href="#likoniferry">LikoniFerry</a>
         <a href="#pirates">Pirates</a>
         <a href="#malindi">Malindi</a>
         <a href="#video">Video</a>
@@ -65,30 +65,21 @@
         <figcaption>LikoniFerry</figcaption>
       </figure>
 
-      <figure id="Pirates">
-        <img class="place" src=" Pirates.jpeg"
+      <figure id="pirates">
+        <img class="place" src="Pirates.jpeg"
         alt="Pirates"
         width="600"height="400">
-        <figcaption>Pirates</figure>/figcaption>
+        <figcaption>Pirates</figcaption>
       </figure>
 
       <h2>Decorative Images</h2>
 
       <!--Empty alt because this image is only decoration-->
-      <img scr="malindi.jpeg" alt="Malindi" width="600" heigth="200">
+      <img src="Malindi.jpeg" alt="Malindi" width="600" height="200" id="malindi">
 
-      <h2 id="Video">Rajasthan Tourism videos/h2>
+      <h2 id="video">Rajasthan Tourism Videos</h2>
 
-        <iframe>
-          width="560
-          height="315"
-
-          src=""
-          tittle="youtube video player"
-          frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media;gyroscope; picture-in-picture; web share"
-          referrerpolicy="strict-origin-when-cross-origin"allowfullscreen>
-        </iframe>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/hGO1KVduwPE?si=vLG4aEhQX_d1zQB7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
        
       </main>
@@ -98,12 +89,12 @@
       </footer>
 
       <!--Back to top button(Javascript shows it when you scroll down)-->
-      <button id="top-btn"tittle="back-to-top"hidden>↑</button>
+      <button id="top-btn" title="back-to-top" hidden>↑</button>
 
       <!--Click-to-enlarge box(hidden until a picture is clicked)-->
-      <div id="lightbox"class="lightbox" hidden>
-        <button id="close-btn"tittle="close">❌</button>
-        <img id="lightbox-img"scr=""alt="">
+      <div id="lightbox" class="lightbox" hidden>
+        <button id="close-btn" title="close">❌</button>
+        <img id="lightbox-img" src="" alt="">
         <p id="lightbox-caption"></p>
         <button id="next-btn">Next→</button>
       </div>
